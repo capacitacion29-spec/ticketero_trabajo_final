@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentación del Proyecto Ticketero</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f5f5f5; }
+        .container { max-width: 1200px; margin: 0 auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        h1 { color: #333; text-align: center; border-bottom: 3px solid #007bff; padding-bottom: 10px; }
+        .version { margin: 20px 0; border: 1px solid #ddd; border-radius: 5px; overflow: hidden; }
+        .version-header { background: #007bff; color: white; padding: 15px; font-size: 18px; font-weight: bold; cursor: pointer; }
+        .version-content { display: none; padding: 15px; }
+        .phase { margin: 15px 0; border-left: 4px solid #28a745; padding-left: 15px; }
+        .phase h3 { color: #28a745; margin: 0 0 10px 0; }
+        .doc-link { display: block; padding: 8px 12px; margin: 5px 0; background: #f8f9fa; border: 1px solid #dee2e6; border-radius: 4px; text-decoration: none; color: #495057; transition: all 0.3s; }
+        .doc-link:hover { background: #e9ecef; transform: translateX(5px); }
+        .prompts-section { margin-top: 30px; border-top: 2px solid #ffc107; padding-top: 20px; }
+        .prompts-section h2 { color: #856404; }
+        .prompt-link { background: #fff3cd; border-color: #ffeaa7; }
+        .prompt-link:hover { background: #ffeaa7; }
+        .toggle-all { text-align: center; margin: 20px 0; }
+        .btn { background: #007bff; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+        .btn:hover { background: #0056b3; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📚 Documentación del Proyecto Ticketero</h1>
+        
+        <div class="toggle-all">
+            <button class="btn" onclick="toggleAll()">Expandir/Contraer Todo</button>
+        </div>
+
+        <div class="version">
+            <div class="version-header" onclick="toggleVersion('v1')">
+                🚀 Versión 1.0.0 - Implementación Base
+            </div>
+            <div class="version-content" id="v1">
+                <div class="phase">
+                    <h3>📋 01 - Análisis de Requerimientos</h3>
+                    <a href="Documentacion/v1.0.0/01-tasks-analista/requerimiento.md" class="doc-link">📄 Requerimientos del Sistema</a>
+                </div>
+                <div class="phase">
+                    <h3>🏗️ 02 - Arquitectura Tecnológica</h3>
+                    <a href="Documentacion/v1.0.0/02-brainstorm-consultor/arquitectura_tecnologica.md" class="doc-link">🏛️ Arquitectura Tecnológica</a>
+                </div>
+                <div class="phase">
+                    <h3>📐 03 - Plan de Arquitectura</h3>
+                    <a href="Documentacion/v1.0.0/03-plan-arquitecto/plan_arquitectura.md" class="doc-link">📋 Plan de Arquitectura</a>
+                    <a href="Documentacion/v1.0.0/03-plan-arquitecto/endpoints.md" class="doc-link">🔗 Endpoints API</a>
+                </div>
+                <div class="phase">
+                    <h3>💻 04 - Implementación</h3>
+                    <a href="Documentacion/v1.0.0/04-implement-programmer/analisis_codigo.md" class="doc-link">🔍 Análisis de Código</a>
+                </div>
+                <div class="phase">
+                    <h3>✅ 05 - Verificación QA</h3>
+                    <a href="Documentacion/v1.0.0/05-verify-qa/verificacion_qa.md" class="doc-link">🧪 Verificación QA</a>
+                </div>
+                <div class="phase">
+                    <h3>🚀 06 - Despliegue</h3>
+                    <a href="Documentacion/v1.0.0/6-deploy/deploy.md" class="doc-link">🚀 Guía de Despliegue</a>
+                </div>
+                <div class="phase">
+                    <h3>📖 07 - Documentación</h3>
+                    <a href="Documentacion/v1.0.0/7-documentacion/documentacion.md" class="doc-link">📚 Documentación Final</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="version">
+            <div class="version-header" onclick="toggleVersion('v2')">
+                ⚡ Versión 2.0.0 - Mejoras y Optimización
+            </div>
+            <div class="version-content" id="v2">
+                <div class="phase">
+                    <h3>📋 01 - Análisis de Requerimientos</h3>
+                    <a href="Documentacion/v2.0.0/01-tasks-analista/requerimiento.md" class="doc-link">📄 Requerimientos del Sistema</a>
+                </div>
+                <div class="phase">
+                    <h3>🏗️ 02 - Arquitectura Tecnológica</h3>
+                    <a href="Documentacion/v2.0.0/02-brainstorm-consultor/arquitectura_tecnologica.md" class="doc-link">🏛️ Arquitectura Tecnológica</a>
+                </div>
+                <div class="phase">
+                    <h3>📐 03 - Plan de Arquitectura</h3>
+                    <a href="Documentacion/v2.0.0/03-plan-arquitecto/plan_arquitectura.md" class="doc-link">📋 Plan de Arquitectura</a>
+                    <a href="Documentacion/v2.0.0/03-plan-arquitecto/endpoints.md" class="doc-link">🔗 Endpoints API</a>
+                </div>
+                <div class="phase">
+                    <h3>💻 04 - Implementación</h3>
+                    <a href="Documentacion/v2.0.0/04-implement-programmer/analisis_codigo.md" class="doc-link">🔍 Análisis de Código</a>
+                </div>
+                <div class="phase">
+                    <h3>✅ 05 - Verificación QA</h3>
+                    <a href="Documentacion/v2.0.0/05-verify-qa/verificacion_qa.md" class="doc-link">🧪 Verificación QA</a>
+                </div>
+                <div class="phase">
+                    <h3>🚀 06 - Despliegue DevOps</h3>
+                    <a href="Documentacion/v2.0.0/06-deploy-devops/deploy.md" class="doc-link">🚀 Guía de Despliegue</a>
+                </div>
+                <div class="phase">
+                    <h3>📖 07 - Documentación</h3>
+                    <a href="Documentacion/v2.0.0/7-documentacion/documentacion.md" class="doc-link">📚 Documentación Final</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="version">
+            <div class="version-header" onclick="toggleVersion('v3')">
+                🔥 Versión 3.0.0 - Versión Avanzada
+            </div>
+            <div class="version-content" id="v3">
+                <div class="phase">
+                    <h3>📋 01 - Análisis de Requerimientos</h3>
+                    <a href="Documentacion/v3.0.0/01-tasks-analista/requerimiento.md" class="doc-link">📄 Requerimientos del Sistema</a>
+                </div>
+                <div class="phase">
+                    <h3>🏗️ 02 - Arquitectura Tecnológica</h3>
+                    <a href="Documentacion/v3.0.0/02-brainstorm-consultor/arquitectura_tecnologica.md" class="doc-link">🏛️ Arquitectura Tecnológica</a>
+                </div>
+                <div class="phase">
+                    <h3>📐 03 - Plan de Arquitectura</h3>
+                    <a href="Documentacion/v3.0.0/03-plan-arquitecto/plan_arquitectura.md" class="doc-link">📋 Plan de Arquitectura</a>
+                    <a href="Documentacion/v3.0.0/03-plan-arquitecto/endpoints.md" class="doc-link">🔗 Endpoints API</a>
+                </div>
+                <div class="phase">
+                    <h3>💻 04 - Implementación</h3>
+                    <a href="Documentacion/v3.0.0/04-implement-programmer/analisis_codigo.md" class="doc-link">🔍 Análisis de Código (Programmer)</a>
+                    <a href="Documentacion/v3.0.0/04-implement-pair/analisis_codigo.md" class="doc-link">👥 Análisis de Código (Pair Programming)</a>
+                </div>
+                <div class="phase">
+                    <h3>✅ 05 - Verificación QA</h3>
+                    <a href="Documentacion/v3.0.0/05-verify-qa/verificacion_qa.md" class="doc-link">🧪 Verificación QA</a>
+                </div>
+                <div class="phase">
+                    <h3>🚀 06 - Despliegue DevOps</h3>
+                    <a href="Documentacion/v3.0.0/06-deploy-devops/deploy.md" class="doc-link">🚀 Guía de Despliegue</a>
+                </div>
+                <div class="phase">
+                    <h3>📖 07 - Documentación Técnica</h3>
+                    <a href="Documentacion/v3.0.0/07-document-writer/manual_y_prompts.md" class="doc-link">📚 Manual y Prompts</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="prompts-section">
+            <h2>🤖 Prompts de IA Utilizados</h2>
+            <div class="phase">
+                <h3>Prompts del Proyecto</h3>
+                <a href="PROMPT/PROMPT 1_ ANÁLISIS - Requerimientos Funcionales del Sistema Ticketero.md" class="doc-link prompt-link">🔍 PROMPT 1: Análisis de Requerimientos</a>
+                <a href="PROMPT/PROMPT 2_ ARQUITECTURA - Diseño de Alto Nivel del Sistema Ticketero.md" class="doc-link prompt-link">🏗️ PROMPT 2: Diseño de Arquitectura</a>
+                <a href="PROMPT/PROMPT 3_ PLAN DETALLADO - Checklist de Implementación del Sistema Ticketero.md" class="doc-link prompt-link">📋 PROMPT 3: Plan de Implementación</a>
+                <a href="PROMPT/PROMPT 4_ IMPLEMENTACIÓN COMPLETA - Código Java del Sistema Ticketero.md" class="doc-link prompt-link">💻 PROMPT 4: Implementación Completa</a>
+                <a href="PROMPT/PROMPT 6A_ Generación de Pruebas Unitarias - Sistema Ticketero.md" class="doc-link prompt-link">🧪 PROMPT 6A: Pruebas Unitarias</a>
+                <a href="PROMPT/PROMPT 6B_ Generación de Pruebas Funcionales - Sistema Ticketero.md" class="doc-link prompt-link">⚡ PROMPT 6B: Pruebas Funcionales</a>
+                <a href="PROMPT/PROMPT 6C_ Generación de Pruebas No Funcionales - Sistema Ticketero.md" class="doc-link prompt-link">🚀 PROMPT 6C: Pruebas No Funcionales</a>
+                <a href="PROMPT/PROMPT 7A_ DEPLOYMENT A AWS CON CDK - Infraestructura como Código.md" class="doc-link prompt-link">☁️ PROMPT 7A: Deployment AWS CDK</a>
+                <a href="PROMPT/PROMPT 7B_ SETUP Y DEPLOY AWS CDK - Ticketero Infrastructure.md" class="doc-link prompt-link">⚙️ PROMPT 7B: Setup AWS CDK</a>
+            </div>
+        </div>
+
+        <div style="margin-top: 30px; padding: 20px; background: #e9ecef; border-radius: 5px; text-align: center;">
+            <p><strong>📌 Nota:</strong> Esta documentación cubre el desarrollo completo del Sistema Ticketero desde la versión 1.0.0 hasta la 3.0.0, incluyendo todos los prompts de IA utilizados en el proceso.</p>
+        </div>
+    </div>
+
+    <script>
+        function toggleVersion(versionId) {
+            const content = document.getElementById(versionId);
+            content.style.display = content.style.display === 'block' ? 'none' : 'block';
+        }
+
+        function toggleAll() {
+            const contents = document.querySelectorAll('.version-content');
+            const isAnyOpen = Array.from(contents).some(content => content.style.display === 'block');
+            
+            contents.forEach(content => {
+                content.style.display = isAnyOpen ? 'none' : 'block';
+            });
+        }
+    </script>
+</body>
+</html>
